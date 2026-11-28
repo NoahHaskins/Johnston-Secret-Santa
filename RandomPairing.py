@@ -1,22 +1,22 @@
 import random
 
 all_names = [
-    "Noah", "Raya", "Nathan", "Gwen", "Kristy",
-    "James", "Madison", "Dylan", "Carter", 
+    "Noah", "Raya", "Nathan", "Izzy", "Gwen", "Kristy", "Morgan",
+    "James", "Jen", "Madison", "Dylan", "Carter", "Tristen",
     "Grandma"
 ]
 
 display_names = [
     "Grandma",
-    "James", "Madison", "Dylan", "Carter", 
-    "Kristy", "Noah", "Raya", "Nathan", "Gwen"
+    "James", "Jen", "Madison", "Dylan", "Carter", 
+    "Kristy", "Morgan", "Noah", "Raya", "Nathan", Izzy, "Gwen"
 ]
 
 LAST_YEAR_PAIRS = {
     # "Giver": "LastYearGiftee"
-    "Noah": "",
-    "Raya": "",
-    "Nathan" : "",
+    "Noah": "James",
+    "Raya": "Madison",
+    "Nathan" : "Noah",
     "Gwen" : "",
     "Kristy" : "",
     "Madison" : "",
@@ -70,16 +70,19 @@ def main():
         # Kirsty Family
         "Noah": {"Raya"},
         "Raya": {"Noah"},
-        "Nathan": {""},
+        "Nathan": {"Izzy"},
+        "Izzy": {"Nathan"}
         "Gwen": {""},
+        "Morgan": {"Kristy"}
         "Kristy": {"Noah", "Raya", "Nathan", "Gwen",  "Kristy"},
         
         #James Family
         "James" : {"Madison", "Dylan", "Carter", "Tristen"},
+        "Jen": {"James"}
         "Madison" : {"Dylan"},
         "Dylan" : {"Madison"},
         "Carter" : {"Tristen"},
-        #"Tristen" : {"Carter"},
+        "Tristen" : {"Carter"},
 
         #Grandma
         "Grandma" : {""},
